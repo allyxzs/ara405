@@ -1,5 +1,21 @@
 # Changelog
 
+## Redesenho da interface — 2026-12-14
+
+- Nova identidade da interface web: mesa de revisão tipográfica. A prova
+  em papel jornal (marcas de corte, barra de cor, cabeçalho de jornal)
+  fica sobre a madeira, com régua metálica à esquerda e lápis vermelho
+  sobre a folha; os achados são trechos impressos riscados, ligados por
+  um traço às correções manuscritas na margem direita, com os sinais
+  clássicos de revisor (deleatur, inserção, transposição, dúvida e
+  “stet” quando está limpo). Estatísticas como ficha da prova com
+  pontilhado, total circulado à mão e externos em notas de rodapé —
+  sem cartões nem tabela.
+- `assets/demo.gif`, `assets/print.png`, `assets/logo.svg` e
+  `assets/grafico.svg` regenerados na nova identidade, com os mesmos
+  valores reais do exemplo embutido. Núcleo, CLI, API JSON e testes
+  inalterados.
+
 ## 0.1.0 — 2026-12-14
 
 - Primeira versão do ARA 405 DocViva: detector de drift de documentação

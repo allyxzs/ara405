@@ -1,10 +1,10 @@
-<p align="center"><img src="assets/logo.svg" width="150" alt="Logo do DocViva: uma folha de prova com marcas de revisor em vermelho"></p>
+<p align="center"><img src="assets/logo.svg" width="150" alt="Logo do DocViva: prova em papel jornal sobre a mesa, régua metálica, sinal de deleatur na margem e lápis vermelho"></p>
 
 # ARA 405 · DocViva
 
 <p align="center"><em>A documentação, conferida com o disco.</em></p>
 
-![DocViva revisando o exemplo embutido: marcas vermelhas aparecem sobre links e comandos que não existem mais](assets/demo.gif)
+![DocViva revisando o exemplo embutido: sobre a mesa de revisão, cada trecho impresso ganha um traço vermelho ligando-o à correção manuscrita na margem](assets/demo.gif)
 
 O DocViva é um revisor de provas para a documentação do seu projeto.
 Ele lê o `README.md` e os demais arquivos Markdown de uma pasta e
@@ -16,7 +16,7 @@ com biblioteca padrão apenas — sem instalar nada, sem mandar código
 para a nuvem e **sem rede**: links externos são apenas listados,
 nunca buscados.
 
-![Folha de prova do DocViva com as cinco primeiras marcas do exemplo embutido](assets/print.png)
+![Mesa de revisão do DocViva: prova em papel jornal com régua metálica, barra de cor, as quatro primeiras marcas ligadas às correções da margem e o lápis vermelho](assets/print.png)
 
 ## O que é conferido
 
@@ -36,6 +36,18 @@ nunca buscados.
 
 Cada marca traz arquivo, linha, alvo e, quando há um candidato
 parecido no disco, uma sugestão do revisor (“talvez seja…”).
+
+A interface web é a mesa desse revisor: uma prova de impressão em
+papel jornal — com marcas de corte, barra de cor e régua metálica
+encostada — sobre a madeira, o lápis vermelho descansando na folha.
+Os achados aparecem como trechos impressos riscados, ligados por um
+traço às correções manuscritas na margem direita, cada uma com seu
+sinal clássico de revisão: o laço do *deleatur* para link que sumiu,
+o acento circunflexo de inserção para âncora órfã, as setas de
+transposição para caminho trocado e o círculo de dúvida para comando
+sem alvo. Os números certos viram a “ficha da prova” com pontilhado
+de sumário, o total de marcas é circulado à mão e os links externos
+descem para as notas de rodapé.
 
 ## Valores reais do exemplo embutido
 
@@ -92,7 +104,7 @@ documentação confere, `1` quando há marcas, `2` para erro de uso.
 
 | Rota | Método | Resposta |
 | --- | --- | --- |
-| `/` | GET | interface web (folha de prova revisada) |
+| `/` | GET | interface web (mesa de revisão tipográfica) |
 | `/api/health` | GET | `{"ok": true, "service": "ara405-docviva", "version": "0.1.0"}` |
 | `/api/demo` | GET | revisão do exemplo embutido em JSON |
 | `/api/scan` | POST | corpo `{"path": "pasta"}` → revisão da pasta |
@@ -134,7 +146,7 @@ assets/grafico.svg
 
 - `src/docviva/core.py` — a varredura: âncoras, links, caminhos e comandos.
 - `src/docviva/report.py` — relatório em texto e gráfico SVG determinístico.
-- `src/docviva/web.py` — a folha de prova (HTML/CSS/JS embutidos, offline).
+- `src/docviva/web.py` — a mesa de revisão: prova em papel jornal, régua, margem manuscrita e lápis vermelho (HTML/CSS/SVG/JS embutidos, offline).
 - `src/docviva/server.py` — servidor local e API JSON.
 - `src/docviva/cli.py` — comandos `demo`, `scan`, `serve`, `grafico`, `help`.
 - `tools/make_gifs.py` — gera `assets/demo.gif` e `assets/print.png` (820×460).
