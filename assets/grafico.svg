@@ -1,33 +1,86 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img">
 <title>DocViva — drift encontrado no exemplo embutido</title>
-<rect width="820" height="460" fill="#f7f1e3"/>
-<rect x="34" y="26" width="752" height="408" fill="#fffdf6" stroke="#d8cdb4"/>
-<line x1="86" y1="26" x2="86" y2="434" stroke="#c0392b" stroke-width="1.5" opacity="0.55"/>
-<text x="110" y="66" font-family="Georgia, serif" font-size="27" fill="#2b2620">DocViva — marcas do revisor</text>
-<text x="110" y="92" font-family="Georgia, serif" font-size="15" fill="#6b5f4c">Exemplo embutido: 9 achado(s) de drift em 2 arquivo(s) Markdown</text>
-<text x="236" y="149" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#2b2620">link local quebrado</text>
-<rect x="250" y="118" width="480" height="52" fill="#efe7d2"/>
-<rect x="250" y="118" width="320" height="52" fill="#b3271e"/>
-<polyline points="250,177 260,181 270,177 280,181 290,177 300,181 310,177 320,181 330,177 340,181 350,177 360,181 370,177 380,181 390,177 400,181 410,177 420,181 430,177 440,181 450,177 460,181 470,177 480,181 490,177 500,181 510,177 520,181 530,177 540,181 550,177 560,181" fill="none" stroke="#b3271e" stroke-width="1.6"/>
-<circle cx="764" cy="144" r="17" fill="none" stroke="#b3271e" stroke-width="2"/>
-<text x="764" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#b3271e">2</text>
-<text x="236" y="227" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#2b2620">âncora quebrada</text>
-<rect x="250" y="196" width="480" height="52" fill="#efe7d2"/>
-<rect x="250" y="196" width="320" height="52" fill="#b3271e"/>
-<polyline points="250,255 260,259 270,255 280,259 290,255 300,259 310,255 320,259 330,255 340,259 350,255 360,259 370,255 380,259 390,255 400,259 410,255 420,259 430,255 440,259 450,255 460,259 470,255 480,259 490,255 500,259 510,255 520,259 530,255 540,259 550,255 560,259" fill="none" stroke="#b3271e" stroke-width="1.6"/>
-<circle cx="764" cy="222" r="17" fill="none" stroke="#b3271e" stroke-width="2"/>
-<text x="764" y="228" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#b3271e">2</text>
-<text x="236" y="305" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#2b2620">caminho citado inexistente</text>
-<rect x="250" y="274" width="480" height="52" fill="#efe7d2"/>
-<rect x="250" y="274" width="480" height="52" fill="#b3271e"/>
-<polyline points="250,333 260,337 270,333 280,337 290,333 300,337 310,333 320,337 330,333 340,337 350,333 360,337 370,333 380,337 390,333 400,337 410,333 420,337 430,333 440,337 450,333 460,337 470,333 480,337 490,333 500,337 510,333 520,337 530,333 540,337 550,333 560,337 570,333 580,337 590,333 600,337 610,333 620,337 630,333 640,337 650,333 660,337 670,333 680,337 690,333 700,337 710,333 720,337" fill="none" stroke="#b3271e" stroke-width="1.6"/>
-<circle cx="764" cy="300" r="17" fill="none" stroke="#b3271e" stroke-width="2"/>
-<text x="764" y="306" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#b3271e">3</text>
-<text x="236" y="383" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#2b2620">comando sem alvo</text>
-<rect x="250" y="352" width="480" height="52" fill="#efe7d2"/>
-<rect x="250" y="352" width="320" height="52" fill="#b3271e"/>
-<polyline points="250,411 260,415 270,411 280,415 290,411 300,415 310,411 320,415 330,411 340,415 350,411 360,415 370,411 380,415 390,411 400,415 410,411 420,415 430,411 440,415 450,411 460,415 470,411 480,415 490,411 500,415 510,411 520,415 530,411 540,415 550,411 560,415" fill="none" stroke="#b3271e" stroke-width="1.6"/>
-<circle cx="764" cy="378" r="17" fill="none" stroke="#b3271e" stroke-width="2"/>
-<text x="764" y="384" text-anchor="middle" font-family="Georgia, serif" font-size="17" fill="#b3271e">2</text>
-<text x="110" y="416" font-family="Georgia, serif" font-size="13" fill="#6b5f4c">Gerado por `bin/ara405 grafico` a partir da varredura real do exemplo — sem rede.</text>
+<rect width="820" height="460" fill="#4a3826"/>
+<rect x="46" y="22" width="736" height="416" fill="#f4efe1" stroke="#c9bda0"/>
+<path d="M49 34 H67 M58 25 V43" stroke="#26221c" stroke-width="1" opacity="0.5"/>
+<path d="M761 34 H779 M770 25 V43" stroke="#26221c" stroke-width="1" opacity="0.5"/>
+<path d="M49 426 H67 M58 417 V435" stroke="#26221c" stroke-width="1" opacity="0.5"/>
+<path d="M761 426 H779 M770 417 V435" stroke="#26221c" stroke-width="1" opacity="0.5"/>
+<rect x="110" y="40" width="75" height="9" fill="#26221c"/>
+<rect x="185" y="40" width="75" height="9" fill="#3d6b7a"/>
+<rect x="260" y="40" width="75" height="9" fill="#a51f16"/>
+<rect x="335" y="40" width="75" height="9" fill="#d9a441"/>
+<rect x="410" y="40" width="75" height="9" fill="#8a7a5c"/>
+<rect x="485" y="40" width="75" height="9" fill="#5d5342"/>
+<rect x="560" y="40" width="75" height="9" fill="#c9bda0"/>
+<rect x="635" y="40" width="75" height="9" fill="#efe8d6"/>
+<rect x="52" y="70" width="26" height="330" fill="#b9bcc0" stroke="#6d7075"/>
+<line x1="64" y1="78" x2="78" y2="78" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="88" x2="78" y2="88" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="98" x2="78" y2="98" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="108" x2="78" y2="108" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="118" x2="78" y2="118" stroke="#33363a" stroke-width="1"/>
+<line x1="64" y1="128" x2="78" y2="128" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="138" x2="78" y2="138" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="148" x2="78" y2="148" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="158" x2="78" y2="158" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="168" x2="78" y2="168" stroke="#33363a" stroke-width="1"/>
+<line x1="64" y1="178" x2="78" y2="178" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="188" x2="78" y2="188" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="198" x2="78" y2="198" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="208" x2="78" y2="208" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="218" x2="78" y2="218" stroke="#33363a" stroke-width="1"/>
+<line x1="64" y1="228" x2="78" y2="228" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="238" x2="78" y2="238" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="248" x2="78" y2="248" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="258" x2="78" y2="258" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="268" x2="78" y2="268" stroke="#33363a" stroke-width="1"/>
+<line x1="64" y1="278" x2="78" y2="278" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="288" x2="78" y2="288" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="298" x2="78" y2="298" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="308" x2="78" y2="308" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="318" x2="78" y2="318" stroke="#33363a" stroke-width="1"/>
+<line x1="64" y1="328" x2="78" y2="328" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="338" x2="78" y2="338" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="348" x2="78" y2="348" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="358" x2="78" y2="358" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="368" x2="78" y2="368" stroke="#33363a" stroke-width="1"/>
+<line x1="64" y1="378" x2="78" y2="378" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="388" x2="78" y2="388" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="398" x2="78" y2="398" stroke="#33363a" stroke-width="1"/>
+<line x1="70" y1="408" x2="78" y2="408" stroke="#33363a" stroke-width="1"/>
+<text x="104" y="86" font-family="Courier New, monospace" font-size="12" letter-spacing="2" fill="#5d5342">PROVA Nº 405 · DOCUMENTAÇÃO × DISCO</text>
+<text x="104" y="128" font-family="Georgia, serif" font-size="34" fill="#26221c">Doc<tspan fill="#a51f16" font-style="italic">Viva</tspan><tspan font-size="20" fill="#5d5342"> — marcas na margem</tspan></text>
+<text x="104" y="152" font-family="Georgia, serif" font-style="italic" font-size="15" fill="#5d5342">Exemplo embutido: 9 achado(s) de drift em 2 arquivo(s) Markdown</text>
+<line x1="104" y1="162" x2="750" y2="162" stroke="#26221c" stroke-width="3"/>
+<text x="246" y="201" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#26221c">link local quebrado</text>
+<line x1="262" y1="212" x2="702" y2="212" stroke="#b3a37f" stroke-width="2" stroke-dasharray="1 6" stroke-linecap="round"/>
+<rect x="262" y="176" width="293" height="30" fill="#a51f16" opacity="0.88"/>
+<polyline points="262,219 272,223 282,219 292,223 302,219 312,223 322,219 332,223 342,219 352,223 362,219 372,223 382,219 392,223 402,219 412,223 422,219 432,223 442,219 452,223 462,219 472,223 482,219 492,223 502,219 512,223 522,219 532,223 542,219 552,223" fill="none" stroke="#a51f16" stroke-width="1.8"/>
+<line x1="710" y1="192" x2="742" y2="188" stroke="#a51f16" stroke-width="2.2"/>
+<ellipse cx="768" cy="192" rx="21" ry="19" fill="none" stroke="#a51f16" stroke-width="2.6" transform="rotate(-6 768 192)"/>
+<text x="768" y="200" text-anchor="middle" font-family="'Segoe Script','Bradley Hand','Comic Sans MS',cursive" font-size="21" fill="#a51f16">2</text>
+<text x="246" y="265" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#26221c">âncora quebrada</text>
+<line x1="262" y1="276" x2="702" y2="276" stroke="#b3a37f" stroke-width="2" stroke-dasharray="1 6" stroke-linecap="round"/>
+<rect x="262" y="240" width="293" height="30" fill="#a51f16" opacity="0.88"/>
+<polyline points="262,283 272,287 282,283 292,287 302,283 312,287 322,283 332,287 342,283 352,287 362,283 372,287 382,283 392,287 402,283 412,287 422,283 432,287 442,283 452,287 462,283 472,287 482,283 492,287 502,283 512,287 522,283 532,287 542,283 552,287" fill="none" stroke="#a51f16" stroke-width="1.8"/>
+<line x1="710" y1="256" x2="742" y2="252" stroke="#a51f16" stroke-width="2.2"/>
+<ellipse cx="768" cy="256" rx="21" ry="19" fill="none" stroke="#a51f16" stroke-width="2.6" transform="rotate(-6 768 256)"/>
+<text x="768" y="264" text-anchor="middle" font-family="'Segoe Script','Bradley Hand','Comic Sans MS',cursive" font-size="21" fill="#a51f16">2</text>
+<text x="246" y="329" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#26221c">caminho citado inexistente</text>
+<line x1="262" y1="340" x2="702" y2="340" stroke="#b3a37f" stroke-width="2" stroke-dasharray="1 6" stroke-linecap="round"/>
+<rect x="262" y="304" width="440" height="30" fill="#a51f16" opacity="0.88"/>
+<polyline points="262,347 272,351 282,347 292,351 302,347 312,351 322,347 332,351 342,347 352,351 362,347 372,351 382,347 392,351 402,347 412,351 422,347 432,351 442,347 452,351 462,347 472,351 482,347 492,351 502,347 512,351 522,347 532,351 542,347 552,351 562,347 572,351 582,347 592,351 602,347 612,351 622,347 632,351 642,347 652,351 662,347 672,351 682,347 692,351" fill="none" stroke="#a51f16" stroke-width="1.8"/>
+<line x1="710" y1="320" x2="742" y2="316" stroke="#a51f16" stroke-width="2.2"/>
+<ellipse cx="768" cy="320" rx="21" ry="19" fill="none" stroke="#a51f16" stroke-width="2.6" transform="rotate(-6 768 320)"/>
+<text x="768" y="328" text-anchor="middle" font-family="'Segoe Script','Bradley Hand','Comic Sans MS',cursive" font-size="21" fill="#a51f16">3</text>
+<text x="246" y="393" text-anchor="end" font-family="Georgia, serif" font-size="15" fill="#26221c">comando sem alvo</text>
+<line x1="262" y1="404" x2="702" y2="404" stroke="#b3a37f" stroke-width="2" stroke-dasharray="1 6" stroke-linecap="round"/>
+<rect x="262" y="368" width="293" height="30" fill="#a51f16" opacity="0.88"/>
+<polyline points="262,411 272,415 282,411 292,415 302,411 312,415 322,411 332,415 342,411 352,415 362,411 372,415 382,411 392,415 402,411 412,415 422,411 432,415 442,411 452,415 462,411 472,415 482,411 492,415 502,411 512,415 522,411 532,415 542,411 552,415" fill="none" stroke="#a51f16" stroke-width="1.8"/>
+<line x1="710" y1="384" x2="742" y2="380" stroke="#a51f16" stroke-width="2.2"/>
+<ellipse cx="768" cy="384" rx="21" ry="19" fill="none" stroke="#a51f16" stroke-width="2.6" transform="rotate(-6 768 384)"/>
+<text x="768" y="392" text-anchor="middle" font-family="'Segoe Script','Bradley Hand','Comic Sans MS',cursive" font-size="21" fill="#a51f16">2</text>
+<text x="734" y="402" text-anchor="end" font-family="'Segoe Script','Bradley Hand','Comic Sans MS',cursive" font-size="19" fill="#a51f16" transform="rotate(-2 734 402)">conferir tudo isto!</text>
+<text x="104" y="420" font-family="Georgia, serif" font-size="13" fill="#5d5342">Gerado por `bin/ara405 grafico` a partir da varredura real do exemplo — sem rede.</text>
 </svg>
